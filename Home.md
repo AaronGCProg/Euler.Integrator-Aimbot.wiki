@@ -17,5 +17,6 @@ DISCLAIMER: Mostly everything was done in cooperation. The statements above refl
 
 1. [Home](https://github.com/AaronGCProg/Euler.Integrator/wiki)
 2. [Objectives](https://github.com/AaronGCProg/Euler.Integrator/wiki/Objectives)
-3. [Features](https://github.com/AaronGCProg/Euler.Integrator/wiki/Features)
-4. [Conclusions](https://github.com/AaronGCProg/Euler.Integrator/wiki/Conclusions)
+3. [Euler Integrator](https://github.com/AaronGCProg/Euler.Integrator/wiki/Euler-Integrator)
+4. [Features](https://github.com/AaronGCProg/Euler.Integrator/wiki/Features)
+5. [Conclusions](https://github.com/AaronGCProg/Euler.Integrator/wiki/Conclusions)
