@@ -54,7 +54,8 @@ We are a group of students in our 2nd year of Videogame Development degree. We a
 * Collision Programmer
 * [AlexMelenchon](https://github.com/AlexMelenchon)
 
->DISCLAIMER: Mostly everything was done in cooperation. The statements above reflect who was the one to take responsability for the section, as well as supervision and final implementation.
+> Mostly everything was done in cooperation. The statements above reflect who was the one to take responsability for the section, as well as supervision and final implementation.
+
 # Team photo
 (Photo of the team)
 
