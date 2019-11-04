@@ -1,6 +1,6 @@
 Welcome to the Euler Integrator wiki! 
 
-#Presentation
+# Presentation
 
 We are a group of students in our 2nd year of Videogame Development degree. We are creating a basic Euler integrator for the CITM's 2nd year Physics II subject, to improve our knowledge of the subject.
 
@@ -10,8 +10,8 @@ DISCLAIMER: Mostly everything was done in cooperation. The statements above refl
 
 (Logo of the team)
 
-#Team photo
+# Team photo
 (Photo of the team)
 
-#Index
+# Index
 
