@@ -1,3 +1,3 @@
 Description of the Euler integrator and main differences between others integrators
 
-The Euler integrator implements a numerical method to solve first order first degree differential equation with a given initial value. It is the most basic explicit method for numerical integration of ordinary differential equations and is the simplest Runge–Kutta method. Its name comes from its creator, Leonhard Euler.
+The Euler integrator implements a numerical method to solve first order first degree differential equation with a given initial value. It is the most basic explicit method for numerical integration of ordinary differential equations and is the simplest of the Runge–Kutta methods, the methods used in temporal discretization for the approximate solutions of ordinary differential equations. It gets its name from its creator, Leonhard Euler.
