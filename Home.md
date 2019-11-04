@@ -11,47 +11,47 @@ DISCLAIMER: Mostly everything was done in cooperation. The statements above refl
 (Logo of the team)
 # Team members
 
-## José Tello:
+### José Tello:
 
 * Project Manager
 * [jose-tello](https://github.com/jose-tello)
 
-## Adrià Serrano López:
+### Adrià Serrano López:
 
 * Physics Lead
 * [adriaserrano97](https://github.com/adriaserrano97)
 
-## David Carrasquet Iniesta:
+### David Carrasquet Iniesta:
 
 * Programming
 * [davidcarrasquet](https://github.com/davidcarrasquet)
 
-## Juan Hernández Almagro:
+### Juan Hernández Almagro:
 
 * Wiki Lead
 * [juanha2](https://github.com/juanha2)
 
-## Oscar Pérez Martín:
+### Oscar Pérez Martín:
 
 * Physics Programmer
 * [oscarpm5](https://github.com/oscarpm5)
 
-## Aaron Guerrero Cruz:
+### Aaron Guerrero Cruz:
 
 * Project Lead & Coordinator
 * [AaronGCProg](https://github.com/AaronGCProg)
 
-## Ferran-Roger Basar i Bosch:
+### Ferran-Roger Basar i Bosch:
 
 * Programming Lead
 * [ferba93](https://github.com/ferba93)
 
-## Xavier Trillo Lucero:
+### Xavier Trillo Lucero:
 
 * Wiki
 * [xatrilu](https://github.com/xatrilu)
 
-## Àlex Melenchón Maza:
+### Àlex Melenchón Maza:
 
 * Collision Programmer
 * [AlexMelenchon](https://github.com/AlexMelenchon)
