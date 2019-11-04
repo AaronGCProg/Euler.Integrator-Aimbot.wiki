@@ -1,6 +1,6 @@
 Our main objective is to develop and implement a numerical integrator based on the Euler Integration. 
 
-In order to achieve this goal, the integrator will:
+In order to achieve this goal, we will program an integrator that will:
 
 * take as inputs: force(s), previous state(s) [pos,vel,acc] of the object(s)
 * provide as outputs: acceleration & velocity & position at current frame
