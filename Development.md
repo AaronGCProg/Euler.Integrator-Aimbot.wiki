@@ -1,4 +1,4 @@
-In this page we will describe how our Euler Integrator works. Throughout this section, we will explain each module of our code and what it tries to accomplish. 
+In this page we will describe how our Euler Integrator works. Throughout this section, we will explain each module of our code and what it tries to accomplish. This project has used the SDL libraries. 
 
 ## Module.h and Application
 
@@ -20,3 +20,34 @@ This item contains the general information and functions such as the mininum val
 
 ## Window
 
+This module creates the window using SDL functions
+
+## Render
+
+The main function of this module is to print every frame and manage the camera position. It has several print functions too such as DrawLine() or DrawCircle().
+
+## Input 
+
+This module gets the user's input (via keyboard and mouse) in order to execute different functionalities. 
+
+## Physics
+
+This module creates the main world, its objects and calculates the position, speed and acceleration of the respective objects via Euler Integration.
+
+### Struct Object
+
+In this struct we define the properties of the object (mass, name, position, etc...) using constructors and we establish the CheckCollisions method.
+
+![object_properties](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/objects_properties.PNG)
+![object_constructors](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/objects_constructors.PNG)
+![checkcollision](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/objects_checkcollisions.PNG)
+
+### Struct World
+
+In this struct we set our gravity, the name of the world and the list (array) of all the objects that are contained in it. 
+
+![world](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/world.PNG)
+
+### Integrate method
+
+![integrator](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/integrator.PNG)
