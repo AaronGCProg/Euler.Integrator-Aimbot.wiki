@@ -54,3 +54,9 @@ In this struct we set our gravity, the name of the world and the list (array) of
 ### Integrate method
 
 ![integrator](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/integrator.PNG)
+
+## Collisions
+
+In this module we check the collisions between all the objects in Update(). We have implemented the ForwardPropagation mehtod which consists of checking in every frame if there is a collision and then set the new speed and position of the two objects colliding.  
+
+![Forward Propagation](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/forward_propagation.PNG)
