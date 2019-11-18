@@ -64,5 +64,5 @@ We are a group of students in our 2nd year of Videogame Development degree. We a
 1. [Home](https://github.com/AaronGCProg/Euler.Integrator/wiki)
 2. [Objectives](https://github.com/AaronGCProg/Euler.Integrator/wiki/Objectives)
 3. [Euler Integrator](https://github.com/AaronGCProg/Euler.Integrator/wiki/Euler-Integrator)
-4. [Features](https://github.com/AaronGCProg/Euler.Integrator/wiki/Features)
+4. [Development and Features](https://github.com/AaronGCProg/Euler.Integrator/wiki/Development-and-Features)
 5. [Conclusions](https://github.com/AaronGCProg/Euler.Integrator/wiki/Conclusions)
