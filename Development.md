@@ -22,14 +22,17 @@ This item contains the general information and functions such as the mininum val
 
 This module creates the window using SDL functions
 
+![window](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/window.PNG)
 ## Render
 
 The main function of this module is to print every frame and manage the camera position. It has several print functions too such as DrawLine() or DrawCircle().
 
+![Render](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/render.PNG)
 ## Input 
 
 This module gets the user's input (via keyboard and mouse) in order to execute different functionalities. 
 
+![input](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/input.PNG)
 ## Physics
 
 This module creates the main world, its objects and calculates the position, speed and acceleration of the respective objects via Euler Integration.
