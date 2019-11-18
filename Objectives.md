@@ -9,7 +9,7 @@ In order to achieve this goal, we will program an integrator that will:
 
 Besides this, we have set our own extra objectives in order to improve and add our own features to our project to make it more interesting. These extra goals include:
 
-* lala
+* Implement SDL for interpreting the results graphically 
 * lele
 * lili
 
