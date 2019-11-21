@@ -57,11 +57,11 @@ In this struct we set our gravity, the name of the world and the list (array) of
 ![world](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/world.PNG)
 
 ### Integrate method
-
+Here we have it, the integrator itself. This function is called each frame, traversing the array of objects in the world and appliying itself to each of them. Takes the object's properties and returns the position, velocity and acceleration of the object in the next iteration.
 ![integrator](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/integrator.PNG)
 
 ## Collisions
 
-In this module we check the collisions between all the objects in Update(). We have implemented the ForwardPropagation mehtod which consists of checking in every frame if there is a collision and then set the new speed and position of the two objects colliding.  
+In this module we check the collisions between all the objects in Update(). We have implemented the ForwardPropagation mehtod which consists of checking in every frame if there is a collision and then set the new speed and position of the two objects colliding (we add "artificial" forces to the objects involved in order to achieve so).  
 
 ![Forward Propagation](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/forward_propagation.PNG)
