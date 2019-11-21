@@ -1,4 +1,6 @@
-In this page we will describe how our Euler Integrator works. Throughout this section, we will explain each item of our code and what it tries to accomplish. This project has used the SDL libraries. 
+In this page we will describe how our Euler Integrator works. We will divide it in 2 parts. First part will be a description of the different code elements that we use while part 2 explains how do those elements interact to make our integrator work.
+
+# First part: the elemments
 
 ## Module.h and Application
 
