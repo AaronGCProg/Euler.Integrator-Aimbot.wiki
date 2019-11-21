@@ -16,7 +16,8 @@ This derivative represents the slope of the tangent line to the curve of the fun
 
 > Ao = (xo, yo)
 
-Then an approximate prediction of the value of the function y(x) is made in the following point: y (x1) ≈ y1
+Then an approximate prediction of the value of the function y(x) is made in the following point: 
+y (x1) ≈ y1
 
 > y1 = yo +(x1– xo) f (xo, yo) = yo + h f (xo, yo)
 
