@@ -31,3 +31,4 @@ Then, we repeat this process to obtain the successives points:
 
 > A2, A3…, xn
 
+In the figure shown up above, the blue curve represents exact solution of the differential equation, and the red one represents all the successive points obtained by Euler's procedure.
