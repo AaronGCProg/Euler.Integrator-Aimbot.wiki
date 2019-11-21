@@ -1,16 +1,18 @@
-Our main objective is to develop and implement a numerical integrator based on the Euler Integration. 
+Our main objective is to develop and implement a numerical integrator based on Euler Integration. 
 
 In order to achieve this goal, we will program an integrator that will:
 
-* take as inputs: force(s), previous state(s) [pos,vel,acc] of the object(s)
-* provide as outputs: acceleration & velocity & position at current frame
-* work with particle-physics (no rigid body)
-* be game-oriented: speed first, accuracy second.
+* Propagate our objects 1D each frame, receiving adjustable inputs
+* Provide as outputs: acceleration & velocity & position at current frame
+* Work with particle-physics
+* Be fast enough to work in-game
 
-Besides this, we have set our own extra objectives in order to improve and add our own features to our project to make it more interesting. These extra goals include:
+Besides those main objectives, we have set our own group of extra objectives in order to improve our project; both making it better and more interesting. These extra goals include:
 
-* Implement SDL for interpreting the results graphically 
-* lele
-* lili
+* Implement SDL library and graphically displaay our results
+* Jump from 1D physics to 2D
+* Work with solid rigids (at least, one shape)
+* Implement aerodynamic drag force 
+
 
 
