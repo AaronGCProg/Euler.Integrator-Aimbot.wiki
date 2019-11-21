@@ -1,3 +1,5 @@
+![Euler](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/Euler1.jpg)
+
 The Euler method is the most basic and simple process used to find approximate numerical solutions, to a first order first degree differential equation, as long as its initial condition is known. 
 
 An ordinary differential equation is the equation that relates an unknown function of a single independent variable with its derivatives. If the major derivative that appears in the equation is of degree one, then we're refering to a first degree ordinary differential equation.
