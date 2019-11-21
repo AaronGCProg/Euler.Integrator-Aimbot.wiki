@@ -67,3 +67,4 @@ In this module we check the collisions between all the objects in Update(). We h
 ![Forward Propagation](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/forward_propagation.PNG)
 
 # Second part: the workflow
+![Workflow diagram](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/Untitled%20Diagram.png)
