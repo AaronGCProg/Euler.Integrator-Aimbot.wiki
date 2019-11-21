@@ -13,6 +13,8 @@ Besides those main objectives, we have set our own group of extra objectives in 
 * Jump from 1D physics to 2D
 * Work with solid rigids (at least, one shape)
 * Implement aerodynamic drag force 
+* Make gravity direction change on key-press
+* Work with time units, not frames (so computing power does not change execution speed)
 
 
 
