@@ -58,7 +58,7 @@ In this struct we set our gravity, the name of the world and the list (array) of
 
 ### Integrate method
 Here we have it, the integrator itself. This function is called each frame, traversing the array of objects in the world and appliying itself to each of them. Takes the object's properties and returns the position, velocity and acceleration of the object in the next iteration.
-![integrator](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/integrator.PNG)
+![integrator](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/Integrator.png)
 
 ## Collisions
 
