@@ -44,13 +44,16 @@ This module creates the main world, its objects and calculates the position, spe
 In this struct we define the properties of the object (mass, name, position, etc...) using constructors and we establish the CheckCollisions method.
 
 ![object_properties](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/objects_properties.PNG)
+
+To make Object managment as easy and efficient as possible, we added multiple ways to create them. Since these are the main players in our Integrator, we want them to be as easy to work with them as possible.
 ![object_constructors](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/objects_constructors.PNG)
+
+A method of our objects which detects when do two instances of objects interact.
 ![checkcollision](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/objects_checkcollisions.PNG)
 
 ### Struct World
 
-In this struct we set our gravity, the name of the world and the list (array) of all the objects that are contained in it. 
-
+In this struct we set our gravity, the name of the world and the list (array) of all the objects that are contained in it.  
 ![world](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/world.PNG)
 
 ### Integrate method
