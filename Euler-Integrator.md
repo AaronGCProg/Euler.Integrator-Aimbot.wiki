@@ -28,3 +28,5 @@ We obtain this way the next approximate point of the solution that would corresp
 
 Then, we repeat this process to obtain the successives points:
 
+> A2, A3…, xn
+
