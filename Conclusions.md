@@ -10,4 +10,5 @@ After everything we have done, we have managed to implement the Euler Integratio
 
 * is fast enough to work in a game.
 
-We have to mention that despite not achieving the extra objective which consisted in changing the direction of the gravity, we have managed to change the magnitude of the gravity itself.    
+* changes the direction of the gravity as well as its magnitude by usign the WASD keys and the S key 
+respectively.    
