@@ -5,6 +5,7 @@
 We are a group of students in 2nd year of Videogame Development degree, creating a basic Euler integrator for CITM's 2nd year Physics II subject, to improve our knowledge on the subject.
 
 
+Download our project [here](https://github.com/AaronGCProg/Euler.Integrator/releases)
 
 # Team members
 
