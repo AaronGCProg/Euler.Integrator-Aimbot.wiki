@@ -4,7 +4,7 @@ In this section we are going to test, validate and prove how our code works. In 
 [![alt text](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/video.PNG)](https://www.youtube.com/watch?v=8hB-Ud9xCqk)
 
 # Video 2
-[![alt text](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/video.PNG)](https://www.youtube.com/watch?v=zREUuTzuxRA)
+[![alt text](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/video2.PNG)](https://www.youtube.com/watch?v=zREUuTzuxRA)
 
 ## Explanation
 
