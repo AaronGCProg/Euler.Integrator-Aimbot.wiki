@@ -16,7 +16,7 @@ In the main loop we create an enum main_states which we will use to call all the
 
 ## Globals
 
-This item contains the general information and functions such as the mininum value, all the window settings, etc... 
+This item contains the general information and functions such as the minimum value, all the window settings, etc... 
 
 ![globals](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/globals.PNG)
 
@@ -27,7 +27,7 @@ This module creates the window using SDL functions
 ![window](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/window.PNG)
 ## Render
 
-The main function of this module is to print every frame and manage the camera position. It has several print functions too such as DrawLine() or DrawCircle().
+The main function of this module is to print every frame and manage the camera position. It has several print functions too, such as DrawLine() or DrawCircle().
 
 ![Render](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/render.PNG)
 ## Input 
@@ -41,11 +41,11 @@ This module creates the main world, its objects and calculates the position, spe
 
 ### Struct Object
 
-In this struct we define the properties of the object (mass, name, position, etc...) using constructors and we establish the CheckCollisions method.
+In this struct we define the properties of the object (mass, name, position, etc...) using constructors, and we establish the CheckCollisions method.
 
 ![object_properties](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/objects_properties.PNG)
 
-To make Object managment as easy and efficient as possible, we added multiple ways to create them. Since these are the main players in our Integrator, we want them to be as easy to work with them as possible.
+To make Object management as easy and efficient as possible, we added multiple ways to create them. Since these are the main players in our Integrator, we want them to be as easy to work with them as possible.
 ![object_constructors](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/objects_constructors.PNG)
 
 A method of our objects which detects when do two instances of objects interact.
@@ -57,7 +57,7 @@ In this struct we set our gravity, the name of the world and the list (array) of
 ![world](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/world.PNG)
 
 ### Integrate method
-Here we have it, the integrator itself. This function is called each frame, traversing the array of objects in the world and appliying itself to each of them. Takes the object's properties and returns the position, velocity and acceleration of the object in the next iteration.
+Here we have it, the integrator itself. This function is called each frame, traversing the array of objects in the world and applying itself to each of them. Takes the object's properties and returns the position, velocity and acceleration of the object in the next iteration.
 ![integrator](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/Integrator.png)
 
 ## Collisions
@@ -69,20 +69,20 @@ In this module we check the collisions between all the objects in Update(). We h
 # Second part: the workflow
 ![Workflow diagram](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/Untitled%20Diagram.png)
 
-We hope a quick glance on the diagram above should be enough to understand how our code opperates. Just to be safe, we'll provide a written step-by-step explanation.
+We hope a quick glance on the diagram above should be enough to understand how our code operates. Just to be safe, we'll provide a written step-by-step explanation.
 
-Our integrator works as many games do: It constists of an infinite main() loop that only breaks on user command (ESC keyyboard press) or if the code returns a false state in any of the steps. This loop checks the state of several modules, each of those with their own methods. Those modules do different things in our code, all working together to create our integrator. So... what happens once we execute our integrator?
+Our integrator works as many games do: It consists of an infinite main() loop that only breaks on user command (ESC keyboard press) or if the code returns a false state in any of the steps. This loop checks the state of several modules, each of those with their own methods. Those modules do different things in our code, all working together to create our integrator. So... what happens once we execute our integrator?
 
 ### First: App Birth
-App module is created in main, inmediatly followed by the call to construction of all modules, keeping a pointer to each of them. This step is mandatory, since the only way modules have of passing information to each other is through App.
+App module is created in main, immediately followed by the call to construction of all modules, keeping a pointer to each of them. This step is mandatory, since the only way modules have of passing information to each other is through App.
 
 ### Preparations
-Once that is down, Init() of all modules is called. in Init(), we assign base values to all needed variables, as well as calling some basic SDL functions. Following that, we proceed to Start() the modules. From a concep standpoint, Start() corresponds to the first frame our code is actually working. Therefore, we define all starting conditions of our world in Start(). Refer to the diagram to look up who does exactly what.
+Once that is down, Init() of all modules is called. in Init(), we assign base values to all needed variables, as well as calling some basic SDL functions. Following that, we proceed to Start() the modules. From a concept standpoint, Start() corresponds to the first frame our code is actually working. Therefore, we define all starting conditions of our world in Start(). Refer to the diagram to look up who does exactly what.
 
-Shold any Init() or Start() fail to execute, we inmediatly print the error in a LOG and close the App. Just a rutinary defense mechanism against memory overloading or even worst, memory corruption.
+Shold any Init() or Start() fail to execute, we immediately print the error in a LOG and close the App. Just a routinely defense mechanism against memory overloading or even worst, memory corruption.
 
 ### Main() Loop
-Once everything is set up, we enter the main loop. From here, we call de Update() method of each module, checking if anything needs to change depending on external inputs (user interaction via keyboard or mouse) or internal inputs (integration of objects each frame, or collision resolving). If everything works as expected, this loop goes on forever. However, should the user want to quit the integrator or should one of the modules return a STOP state (signifiying a fatal error was detected)...
+Once everything is set up, we enter the main loop. From here, we call the Update() method of each module, checking if anything needs to change depending on external inputs (user interaction via keyboard or mouse) or internal inputs (integration of objects each frame, or collision resolving). If everything works as expected, this loop goes on forever. However, should the user want to quit the integrator or should one of the modules return a STOP state (signifying a fatal error was detected)...
 
 ### Finish State
 We prepare our code to close itself. Clean Up method of each module is called, deleting all instances of every object, pointing every pointer to null. We also quit all subsystems (mainly, SDL).
