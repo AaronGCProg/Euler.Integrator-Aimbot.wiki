@@ -15,6 +15,7 @@ Besides those main objectives, we have set our own group of extra objectives in 
 * Implement aerodynamic drag force 
 * Make gravity direction change on key-press
 * Work with time units, not frames (so computing power does not change execution speed)
+* Add a mouse joint to move the objects with a mouse
 
 
 
