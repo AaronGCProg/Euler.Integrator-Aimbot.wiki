@@ -20,4 +20,4 @@ Finally, there is some information displayed at the top of the window that indic
 
 In the video num 2, we can see how the squares collide with the floor added. Now, this squares fall slower because we have set their sizes to 1m. 
 
-As well, we can see in this video that the direction of the gravity changes with the WASD keys (with the value of the gravity in the direction increasing as long as these keys are pressed) and that its value resets with the spacebar.
+As well, we can see in this video that the direction of the gravity changes with the WASD keys (with the value of the gravity in the direction increasing as long as these keys are pressed) and that the value of the gravity resets with the spacebar.
