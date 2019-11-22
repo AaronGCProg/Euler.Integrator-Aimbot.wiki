@@ -1,4 +1,4 @@
-**Welcome to the Euler Integrator Report! **
+# Welcome to the Euler Integrator Report!
 
 # Presentation
 
