@@ -8,6 +8,6 @@ After everything we have done, we have managed to implement the Euler Integratio
   - aerodynamic drag force
   - solid rigids (with squares) 
 
-* Changes the direction and magnitude of the gravity with the WASD keys and resets to default gravity value by pressing spacebar.
+* Changes the direction of the gravity with W, A and D keys and increases its magnitude by pressing S. This value can be reseted by pressing spacebar.
 
 * is fast enough to work in a game.
