@@ -8,16 +8,16 @@ In this section we are going to test, validate and prove how our code works. In 
 
 ## Explanation
 
-The first thing shown in the first video is that every time the right mouse button is clicked, a red square appears at the position of mouse cursor. This is due to the SDL library, which let us display graphical results on the screen. 
+The first thing shown in the first video is that every time the right mouse button is clicked, a red square appears at the position of the cursor. This is due to the SDL library, which let us display graphical results on the screen. 
 
 As soon as we make a square appear, we can see that it automatically moves downwards due to the default gravity that we have established. 
 
-When two red squares collide, both of them react because of the collision. This reaction changes the position of each square and sets a new direction, velocity and acceleration for each of them. 
+When two red squares collide, both of them react because of the collision system. This reaction changes the position of each square and sets a new direction, velocity and acceleration for each of them. 
 
 If two squares are created at the same spot at the same time, we can see clearly how they repel due to the forward propagation system in our code.
 
-Finally, there is some information displayed at the top of the window that indicates the time between framaes in milliseconds, the target FPS (30 in this case), the average FPS, and the actual FPS running. 
+Finally, there is some information displayed at the top of the window that indicates the time between frames in milliseconds, the project's FPS (30 in this case), the average FPS, and the actual FPS running. 
 
-In the video num. 2, we can see how the squares collide with the floor added. Now, this squares fall slower because we have set their sizes to 1m. 
+In the second video, we can see how the squares collide, after a floor has been added. Now, this squares fall slower because we have set their sizes to 1 meter.
 
-As well, we can see in this video that the direction of the gravity changes with the W, A and D keys and the magnitude of it can be increased by pressing S. The value of the gravity can be reset with the spacebar key.
+We can also see that the direction of the gravity changes with the W, A and D keys, and that its magnitude can be increased by pressing S. The value of the gravity can be reset with the spacebar key.
