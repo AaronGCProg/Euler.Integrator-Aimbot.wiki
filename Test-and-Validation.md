@@ -1,4 +1,4 @@
-In this section we are going to test, validate and prove how our code works. In order to do this, we have recorded a little video that shows the main features of our proyect. 
+In this section we are going to test, validate and prove how our code works. In order to do this, we have recorded a little video that shows the main features of our project. 
 
 # Video 1
 [![alt text](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/video.PNG)](https://www.youtube.com/watch?v=8hB-Ud9xCqk)
@@ -16,8 +16,8 @@ When two red squares collide, both of them react because of the collision. This 
 
 If two squares are created at the same spot at the same time, we can see clearly how they repel due to the forward propagation system in our code.
 
-Finally, there is some information displayed at the top of the window that indicates the time between frmaes in miliseconds, the target FPS (30 in this case), the average FPS, and the actual FPS running. 
+Finally, there is some information displayed at the top of the window that indicates the time between framaes in milliseconds, the target FPS (30 in this case), the average FPS, and the actual FPS running. 
 
-In the video num 2, we can see how the squares collide with the floor added. Now, this squares fall slower because we have set their sizes to 1m. 
+In the video num. 2, we can see how the squares collide with the floor added. Now, this squares fall slower because we have set their sizes to 1m. 
 
-As well, we can see in this video that the direction of the gravity changes with the W, A and D keys and the magnitude of it can be increased by pressing S. The value of the gravity can be reseted with the spacebar key.
+As well, we can see in this video that the direction of the gravity changes with the W, A and D keys and the magnitude of it can be increased by pressing S. The value of the gravity can be reset with the spacebar key.
