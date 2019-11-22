@@ -8,7 +8,7 @@ After everything we have done, we have managed to implement the Euler Integratio
   - aerodynamic drag force
   - solid rigids (with squares) 
 
-* is fast enough to work in a game.
-
 * changes the direction of the gravity as well as its magnitude by usign the WASD keys and the S key 
-respectively.    
+respectively. 
+
+* is fast enough to work in a game.
