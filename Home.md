@@ -8,7 +8,7 @@ We are a group of students in 2nd year of Videogame Development degree, creating
 
 # Team members
 
-### José Luis Redondo Tello:
+### Jose Luis Redondo Tello:
 
 * Project Manager
 * [jose-tello](https://github.com/jose-tello)
