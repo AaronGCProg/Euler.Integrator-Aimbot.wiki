@@ -1,1 +1,15 @@
-tests here pls
+In this section we are going to test, validate and prove how our code works. In order to do this, we have recorded a little video that shows the main features of our proyect. 
+
+# Video
+
+## Explanation
+
+The first thing shown in this video is that every time the right mouse button is clicked, a red square appears at the position of mouse cursor. This is due to the SDL library, which let us display graphical results on the screen. 
+
+As soon as we make a square appear, we can see that it automatically moves downwards due to the default gravity that we have established. The direction of the gravity can be changed by pressing the arrow keys in the keyboard.
+
+When two red squares collide, both of them react because of the collision. This reaction changes the position of each square and sets a new direction, velocity and acceleration for each of them. 
+
+If two squares are created at the same spot at the same time, we can see clearly how they repel due to the forward propagation system in our code.
+
+Finally, there is some information displayed at the top of the window that indicates the time between frmaes in miliseconds, the target FPS (30 in this case), the average FPS, and the actual FPS running. 
