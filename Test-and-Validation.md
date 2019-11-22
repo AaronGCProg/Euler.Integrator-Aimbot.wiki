@@ -6,6 +6,9 @@ In this section we are going to test, validate and prove how our code works. In 
 # Video 2
 [![alt text](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/video2.PNG)](https://www.youtube.com/watch?v=_KojSe_kBuI&feature=youtu.be)
 
+# Video 3 - Mouse Joint
+[![alt text](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/video2.PNG)](https://youtu.be/QEF8xZWShak)
+
 ## Explanation
 
 The first thing shown in the first video is that every time the right mouse button is clicked, a red square appears at the position of the cursor. This is due to the SDL library, which let us display graphical results on the screen. 
