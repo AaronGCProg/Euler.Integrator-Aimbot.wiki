@@ -8,7 +8,7 @@ In this section we are going to test, validate and prove how our code works. In 
 
 ## Explanation
 
-The first thing shown in this video is that every time the right mouse button is clicked, a red square appears at the position of mouse cursor. This is due to the SDL library, which let us display graphical results on the screen. 
+The first thing shown in the first video is that every time the right mouse button is clicked, a red square appears at the position of mouse cursor. This is due to the SDL library, which let us display graphical results on the screen. 
 
 As soon as we make a square appear, we can see that it automatically moves downwards due to the default gravity that we have established. 
 
@@ -18,4 +18,6 @@ If two squares are created at the same spot at the same time, we can see clearly
 
 Finally, there is some information displayed at the top of the window that indicates the time between frmaes in miliseconds, the target FPS (30 in this case), the average FPS, and the actual FPS running. 
 
-In the video num 2, we can see how the squares collide with the floor added. Now, this squares fall slower because we have set their sizes to 1m.
+In the video num 2, we can see how the squares collide with the floor added. Now, this squares fall slower because we have set their sizes to 1m. 
+
+As well, we can see in this video that the gravity changes with the WASD keys, that its value increases with the S key and that its value resets with the spacebar.
