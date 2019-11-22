@@ -1,13 +1,20 @@
-After everything we have done, we have managed to implement the Euler Integration in our own project. Throughout the development we have accomplished all the main objectives that we established at the beginning of the project, while also approaching the extra objectives that we set in order to make our program more interesting, resulting in a program that:
+In order to evaluate our project, thus extracting our conclusions, we'll adress each objective individually.
+Our objectives were:
 
-* given a specific input, not only propagates our object 1D each frame, but also 2D using time units, not frames (so computing power does not change execution speed).
 
-* provides as outputs acceleration, velocity and position in a graphical display using SDL libraries.
+# Main Objectives
+## Propagate our objects 1D each frame, receiving adjustable inputs
+##  Provide as outputs: acceleration & velocity & position at current frame
+##  Work with particle-physics
+##  Be fast enough to work in-game
 
-* works with particle physics, along with these extra features:
-  - aerodynamic drag force
-  - solid rigids (with squares)
 
-* Changes the direction of the gravity with W, A and D keys and increases its magnitude by pressing S. This value can be reset by pressing spacebar.
 
-* is fast enough to work in a game.
+# Bonus Objectives
+##  Implement SDL library and graphically display our results
+##  Jump from 1D physics to 2D
+##  Work with solid rigids (at least, one shape)
+##  Implement aerodynamic drag force 
+##  Make gravity direction change on key-press
+##  Work with time units, not frames (so computing power does not change execution speed)
+
