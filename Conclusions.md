@@ -5,8 +5,8 @@ After everything we have done, we have managed to implement the Euler Integratio
 * provides as outputs acceleration, velocity and position in a graphical display using SDL libraries.
 
 * works with particle physics, along with these extra features:
-- aerodynamic drag force
-- solid rigids (with squares)
+  - aerodynamic drag force
+  - solid rigids (with squares)
 
 * Changes the direction of the gravity with W, A and D keys and increases its magnitude by pressing S. This value can be reset by pressing spacebar.
 
