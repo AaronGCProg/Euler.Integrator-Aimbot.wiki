@@ -6,7 +6,6 @@ We are a group of students in 2nd year of Videogame Development degree. We are c
 
 
 
-(Logo of the team)
 # Team members
 
 ### José Tello:
