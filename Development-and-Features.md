@@ -64,7 +64,13 @@ Here we have it, the integrator itself. This function is called each frame, trav
 
 In this module we check the collisions between all the objects in Update(). We have implemented the ForwardPropagation mehtod which consists of checking in every frame if there is a collision and then set the new speed and position of the two objects colliding (we add "artificial" forces to the objects involved in order to achieve so).  
 
-![Forward Propagation](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/forward_propagation.PNG)
+![mouse](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/forward_propagation.PNG)
+
+
+## Mouse Joint
+
+Inside Module Scene, we included a special feature that allows you to drag an object by simply clicking on it. When you are dragging the object, it becomes a rigid object and collides with the enviroment! In order to drag, just Right Click to one object and move the mouse without letting go of the button; when you stop clicking, the object stops being dragged.
+![Forward Propagation](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/mouse.PNG)
 
 # Second part: the workflow
 ![Workflow diagram](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/Untitled%20Diagram.png)
