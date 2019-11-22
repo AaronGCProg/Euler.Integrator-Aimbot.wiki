@@ -1,7 +1,7 @@
 In this section we are going to test, validate and prove how our code works. In order to do this, we have recorded a little video that shows the main features of our proyect. 
 
 # Video
-
+[![alt text](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/video.PNG)](https://www.youtube.com/watch?v=8hB-Ud9xCqk)
 ## Explanation
 
 The first thing shown in this video is that every time the right mouse button is clicked, a red square appears at the position of mouse cursor. This is due to the SDL library, which let us display graphical results on the screen. 
