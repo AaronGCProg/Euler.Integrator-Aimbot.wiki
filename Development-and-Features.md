@@ -70,7 +70,7 @@ In this module we check the collisions between all the objects in Update(). We h
 ## Mouse Joint
 
 Inside Module Scene, we included a special feature that allows you to drag an object by simply clicking on it. When you are dragging the object, it becomes a rigid object and collides with the enviroment! In order to drag, just Right Click to one object and move the mouse without letting go of the button; when you stop clicking, the object stops being dragged.
-![mouse](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/mouse.PNG)
+![mouse](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/mouse.png)
 
 # Second part: the workflow
 ![Workflow diagram](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/Untitled%20Diagram.png)
