@@ -24,3 +24,7 @@ Finally, there is some information displayed at the top of the window that indic
 In the second video, we can see how the squares collide, after a floor has been added. Now, this squares fall slower because we have set their sizes to 1 meter.
 
 We can also see that the direction of the gravity changes with the W, A and D keys, and that its magnitude can be increased by pressing S. The value of the gravity can be reset with the spacebar key.
+
+In the third video, we can see how the mouse joint works, after hitting right click when the mouse is within an object boundaries, the object becomes draggable and collides with the enviroment. As you can see, the vector that unifies the object with the mouse is blit in the window, giving the user a visual reference to move the object.
+
+To stop dragging the object, just release the button. 
