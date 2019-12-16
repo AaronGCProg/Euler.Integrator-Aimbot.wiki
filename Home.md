@@ -11,12 +11,12 @@ Download our project [here](https://github.com/AaronGCProg/Euler.Integrator/rele
 
 ### Jose Luis Redondo Tello:
 
-* Project Manager
+* Programming
 * [jose-tello](https://github.com/jose-tello)
 
 ### Adrià Serrano López:
 
-* Physics Lead
+* Project Lead & Coordinator
 * [adriaserrano97](https://github.com/adriaserrano97)
 
 ### David Carrasquet Iniesta:
@@ -26,17 +26,17 @@ Download our project [here](https://github.com/AaronGCProg/Euler.Integrator/rele
 
 ### Juan Hernández Almagro:
 
-* Wiki Lead
+* Report Lead
 * [juanha2](https://github.com/juanha2)
 
 ### Oscar Pérez Martín:
 
-* Physics Programmer
+* Physics Programmer Lead
 * [oscarpm5](https://github.com/oscarpm5)
 
 ### Aaron Guerrero Cruz:
 
-* Project Lead & Coordinator
+* Programming
 * [AaronGCProg](https://github.com/AaronGCProg)
 
 ### Ferran-Roger Basar i Bosch:
@@ -46,12 +46,12 @@ Download our project [here](https://github.com/AaronGCProg/Euler.Integrator/rele
 
 ### Xavier Trillo Lucero:
 
-* Wiki
+* Physics Programmer
 * [xatrilu](https://github.com/xatrilu)
 
 ### Àlex Melenchón Maza:
 
-* Collision Programmer
+* Physics Programmer
 * [AlexMelenchon](https://github.com/AlexMelenchon)
 
 > Mostly everything was done in cooperation. The statements above reflect who was the one to take responsability for the section, as well as supervision and final implementation.
