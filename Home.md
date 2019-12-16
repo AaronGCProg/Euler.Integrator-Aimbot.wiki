@@ -56,10 +56,4 @@ Download our project [here](https://github.com/AaronGCProg/Euler.Integrator/rele
 
 > Mostly everything was done in cooperation. The statements above reflect who was the one to take responsability for the section, as well as supervision and final implementation.
 
-# Index
 
-1. [Home](https://github.com/AaronGCProg/Euler.Integrator/wiki)
-2. [Objectives](https://github.com/AaronGCProg/Euler.Integrator/wiki/Objectives)
-3. [Euler Integrator](https://github.com/AaronGCProg/Euler.Integrator/wiki/Euler-Integrator)
-4. [Development and Features](https://github.com/AaronGCProg/Euler.Integrator/wiki/Development-and-Features)
-5. [Conclusions](https://github.com/AaronGCProg/Euler.Integrator/wiki/Conclusions)
