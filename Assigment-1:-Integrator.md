@@ -3,9 +3,10 @@
 
 1. [Presentation](https://github.com/AaronGCProg/Euler.Integrator/wiki/Assigment-1:-Integrator#presentation)
 2. [Objectives](https://github.com/AaronGCProg/Euler.Integrator/wiki/Assigment-1:-Integrator#objectives)
-3. [Euler Integrator](https://github.com/AaronGCProg/Euler.Integrator/wiki/Euler-Integrator)
-4. [Development and Features](https://github.com/AaronGCProg/Euler.Integrator/wiki/Development-and-Features)
-5. [Conclusions](https://github.com/AaronGCProg/Euler.Integrator/wiki/Conclusions)
+3. [Euler Integrator](https://github.com/AaronGCProg/Euler.Integrator/wiki/Assigment-1:-Integrator#euler-integrator)
+4. [Development and Features](https://github.com/AaronGCProg/Euler.Integrator/wiki/Assigment-1:-Integrator#development-and-features)
+5. [Test and Validation](https://github.com/AaronGCProg/Euler.Integrator/wiki/Assigment-1:-Integrator#test-and-validation)
+6. [Conclusions](https://github.com/AaronGCProg/Euler.Integrator/wiki/Assigment-1:-Integrator#conclusions)
 
 # Presentation
 
