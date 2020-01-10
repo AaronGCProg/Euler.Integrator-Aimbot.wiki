@@ -75,6 +75,21 @@ The Monte Carlo method is a subset of computational algorithms that use the proc
 This method is widely used and useful in many sector such as physics, engineering, computanional biology, etc.. 
 # Development and Features
 
+We have worked from our previous mission [The Euler Integrator](https://github.com/AaronGCProg/Euler.Integrator/wiki/Assignment-1:-Integrator), so we recommend to have a look at how we structured the development to fully understand all the changes and new features explained below.
+
+### Collision
+The collision system has been changed from the previous one. We have implemented collisions with the screen limits to reduce the number of iterations of the Monte Carlo method in order to hit an objective. We have also restructured the OnCollision and resolveCollision system, now we avoid checking collisions already checked and we check first if there could be a pontetial collision to later on proceed to the more complex check collision function (with sqrt). 
+
+### Aimbot
+We have created a new module Aimbot, which will be the central part of this project. Our aimbot has four principal states:
+
+ 1. **Idle**: do nothing.
+ 2. **Calculate MonteCarlo**: if there's a target, we will calculate the trajectory using the Monte Carlo method.
+ 3. **Finished calculating MonteCarlo**: Once we know the trajectory we are ready to shoot.
+ 4. **Shoot**: We shoot the bullet and reset the state to idle.
+
+We get the input of the user right before all the logic and calculations. If we press the left mouse button, we trigger the "Calculate MonteCarlo state" which will calculate the trajectory and will take us to the "Calculated MonteCarlo state". Once in here, the user can press SPACE and trigger the last state "shoot", that will shoot a bullet to its objective through the trajectory calculated before.
+
 # Test and Validation
 
 # Conclusions
