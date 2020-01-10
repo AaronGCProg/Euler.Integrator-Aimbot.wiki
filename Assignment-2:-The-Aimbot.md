@@ -58,13 +58,21 @@ The main objective of this assignment is to develop and implement an automatic t
 
 As extra objectives and features we have set the following ones:
 * Make objects move with a mouse joint.
-* Make an humanoid objects that receive a variable amount of damage depending on where the bullet hits. 
+* Make a humanoid objects that receive a variable amount of damage depending on where the bullet hits. 
 * Debug mode where all montecarlo paths are blit to the screen.
 
 > It is important to note that before proceeding to make all these objectives we plan on cleaning and polishing the Euler Integrator project first in order to work more efficiently
 
 # Monte Carlo method
 
+The Monte Carlo method is a subset of computational algorithms that use the process of repeated random sampling to make numerical estimations of unknown parameters. During a Monte Carlo simulation, values are sampled at random from the input probability distributions. Each set of samples is called an iteration, and the resulting outcome from that sample is recorded.  Monte Carlo methods vary, but tend to follow a particular pattern that consists of the following 4 steps.
+
+1. Define a domain of possible inputs
+2. Generate inputs randomly from a probability distribution over the domain
+3. Perform a deterministic computation on the inputs
+4. Aggregate the results
+
+This method is widely used and useful in many sector such as physics, engineering, computanional biology, etc.. 
 # Development and Features
 
 # Test and Validation
