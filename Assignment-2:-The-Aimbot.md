@@ -15,6 +15,48 @@ We are a group of students in 2nd year of Videogame Development degree, creating
 Download our project here
 # Team members
 
+### Jose Luis Redondo Tello:
+
+* Programming
+* [jose-tello](https://github.com/jose-tello)
+
+### Adrià Serrano López:
+
+* Project Lead & Coordinator
+* [adriaserrano97](https://github.com/adriaserrano97)
+
+### David Carrasquet Iniesta:
+
+* Programming
+* [davidcarrasquet](https://github.com/davidcarrasquet)
+
+### Juan Hernández Almagro:
+
+* Report Lead
+* [juanha2](https://github.com/juanha2)
+
+### Oscar Pérez Martín:
+
+* Physics Programmer Lead
+* [oscarpm5](https://github.com/oscarpm5)
+
+### Aaron Guerrero Cruz:
+
+* Coordinator & Programming
+* [AaronGCProg](https://github.com/AaronGCProg)
+
+### Ferran-Roger Basar i Bosch:
+
+* Programming Lead
+* [ferba93](https://github.com/ferba93)
+
+### Àlex Melenchón Maza:
+
+* Physics Programmer
+* [AlexMelenchon](https://github.com/AlexMelenchon)
+
+> Mostly everything was done in cooperation. The statements above reflect who was the one to take responsability for the section, as well as supervision and final implementation.
+
 # Objectives
 
 # Monte Carlo method
