@@ -1,11 +1,12 @@
 # Welcome to the Aimbot Report!
 # Index
 
-1. [Home](https://github.com/AaronGCProg/Euler.Integrator/wiki)
-2. [Objectives](https://github.com/AaronGCProg/Euler.Integrator/wiki/Objectives)
-3. [Monte Carlo method](https://github.com/AaronGCProg/Euler.Integrator/wiki/Monte-Carlo-method)
-4. [Development and Features](https://github.com/AaronGCProg/Euler.Integrator/wiki/Development-and-Features)
-5. [Conclusions](https://github.com/AaronGCProg/Euler.Integrator/wiki/Conclusions)
+1. [Home](https://github.com/AaronGCProg/Euler.Integrator/wiki/Assigment-2:-The-Aimbot#presentation)
+2. [Objectives](https://github.com/AaronGCProg/Euler.Integrator/wiki/Assigment-2:-The-Aimbot#objectives)
+3. [Monte Carlo method](https://github.com/AaronGCProg/Euler.Integrator/wiki/Assigment-2:-The-Aimbot#monte-carlo-method)
+4. [Development and Features](https://github.com/AaronGCProg/Euler.Integrator/wiki/Assigment-2:-The-Aimbot#development-and-features)
+5. [Test and Validation](https://github.com/AaronGCProg/Euler.Integrator/wiki/Assigment-2:-The-Aimbot#test-and-validation)
+6. [Conclusions](https://github.com/AaronGCProg/Euler.Integrator/wiki/Assigment-2:-The-Aimbot#conclusions)
 
 # Presentation
 
