@@ -94,6 +94,17 @@ We get the input of the user right before all the logic and calculations. If we 
 Let's have a look at this function since here it is where the basis of the Monte Carlo method resides. Each time we want to calculate a new trajectory, we add a new particle called propagation object. We generate random numbers for the speed and angle of the trajectory. In each iteration, the propagation object will get these values and we will be checking if there is any collision with the target. In case of a collision, we will set our trajectory the angle and speed values of the propagation object that has collided. We now have the result trajectory and we are ready to shoot a particle through it. To make the particle describe the trajectory movement, we have added to our Object struct a function called AddSpeed(), which sets the speed of the result trajectory.
 ![](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/calculatetrajectory.PNG)
 
+## Workflow (Aimbot Update UML)
+
+![](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/AimbotUpdate.png)
+
+### Explanation
+The UML up above shows us briefly all the operations that our code follows in one frame. The first thing our aimbot does in the update is getting the user's input. In case of no input (or different from left mouse button or space bar), the aimbot will do nothing and return to getting the input in the next frame.
+
+In case the left mouse button is pressed, the aimbot will reset the possible remaining or previous propagations objects. Then, it will proceed to the calculation of the Monte Carlo method. If there is no objective, it will stop there and we will wait for the next frame. In case of an available target, the aimbot will calculate the trajectory generating random values for the speed and angle. If the object doesn't collide, we will do more iterations until it collides. Finally, when the object collides, we will have the desired trajectory calculated. 
+
+On the other hand, if the space bar is pressed, the aimbot will seek for trajectories calculated. If there is no trajectory available, it will return to the beginning in the next frame. However, if there is an available trajectory it will proceed to shoot the object!
+
 # Test and Validation
 
 # Conclusions
