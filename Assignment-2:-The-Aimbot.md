@@ -50,6 +50,18 @@ Download our project [here](https://github.com/AaronGCProg/Euler.Integrator/rele
 > Mostly everything was done in cooperation. The statements above reflect who was the one to take responsability for the section, as well as supervision and final implementation.
 
 # Objectives
+The main objective of this assignment is to develop and implement an automatic targeting algorithm (aimbot). This aimbot must: 
+* take as inputs: position of the shooter, position of the target
+* provide as output: initial velocity of the bullet that results in a hit (or damage) to the target
+* work with particle-physics (no rigid body required)
+* be game-oriented: speed first, accuracy second
+
+As extra objectives and features we have set the following ones:
+* Make objects move with a mouse joint.
+* Make an humanoid objects that receive a variable amount of damage depending on where the bullet hits. 
+* Debug mode where all montecarlo paths are blit to the screen.
+
+> It is important to note that before proceeding to make all these objectives we plan on cleaning and polishing the Euler Integrator project first in order to work more efficiently
 
 # Monte Carlo method
 
