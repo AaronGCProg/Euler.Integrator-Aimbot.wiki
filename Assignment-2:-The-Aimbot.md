@@ -90,6 +90,8 @@ We have created a new module Aimbot, which will be the central part of this proj
 
 We get the input of the user right before all the logic and calculations. If we press the left mouse button, we trigger the "Calculate MonteCarlo state" which will calculate the trajectory and will take us to the "Calculated MonteCarlo state". Once in here, the user can press SPACE and trigger the last state "shoot", that will shoot a bullet to its objective through the trajectory calculated before.
 
+### Calculate trajectory (Monte Carlo)
+Let's have a look at this function since here it is where the basis of the Monte Carlo method resides. Each time we want to calculate a new trajectory, we add a new particle called propagation object. We generate random numbers for the speed and angle of the trajectory. In each iteration, the propagation object will get these values and we will be checking if there is any collision with the target. In case of a collision, we will set our trajectory the angle and speed values of the propagation object that has collided. This way we now have the result trajectory and we are ready to shoot a particle through it. 
 # Test and Validation
 
 # Conclusions
