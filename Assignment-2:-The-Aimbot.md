@@ -81,7 +81,7 @@ We have worked from our previous mission [The Euler Integrator](https://github.c
 The collision system has been changed from the previous one. We have implemented collisions with the screen limits to reduce the number of iterations of the Monte Carlo method in order to hit an objective. We have also restructured the OnCollision and resolveCollision system, now we avoid checking collisions already checked and we check first if there could be a pontetial collision to later on proceed to the more complex check collision function (with sqrt). 
 
 ### Aimbot
-We have created a new module Aimbot, which will be the central part of this project. Our aimbot has four principal states:
+We have created a new module Aimbot, which will be the central part of this project. Our aimbot has four principal states that we will manage with a switch function:
 
  1. **Idle**: do nothing.
  2. **Calculate MonteCarlo**: if there's a target, we will calculate the trajectory using the Monte Carlo method.
