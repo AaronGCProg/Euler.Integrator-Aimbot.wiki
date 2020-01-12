@@ -170,7 +170,10 @@ Thanks to the FPS display in the window title, we were well aware in every momen
 ### Make objects move with a mouse joint.
 
 ### Make a humanoid object that receives a variable amount of damage depending on where the bullet hits.
-
+Due to some complications of the main objectives and wanting to focuse on polishing the Monte Carlo algorithm, we haven't managed the time correctly to make this objective.
+ 
 ### Debug mode where all montecarlo paths are blit to the screen.
+
+We have implemented the F8 key which shows us all iterations of Monte Carlo. Although not all paths are blit at the same time, we have managed to graphically display each iteration correctly.
 
 ### Optimize the Monte Carlo mehotd as far as possible, priorizing its speed rather than its accuracy.
