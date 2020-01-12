@@ -105,7 +105,7 @@ In each iteration, the propagation object will get these values and we will be c
 
 It is important to note that our function always does the maximun iterations defined and everytime there's a possible collision we check the number of the active iterations solved from that moment. If it's less from the previous ones, we update the "result" trajectory. This way we are optimizing the Monte Carlo method to be ready to shoot as fast as possible. 
 
-![](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/calculatetrajectory.PNG)
+![](https://github.com/AaronGCProg/Euler.Integrator-Aimbot/blob/master/wiki/trajectory.PNG)
 
 ## Workflow (Aimbot Update UML)
 
@@ -119,5 +119,9 @@ In case the left mouse button is pressed, the aimbot will reset the possible rem
 On the other hand, if the space bar is pressed, the aimbot will seek for trajectories calculated. If there is no trajectory available, it will return to the beginning in the next frame. However, if there is an available trajectory it will proceed to shoot the object!
 
 # Test and Validation
+
+## Video
+
+[![alt text](https://github.com/AaronGCProg/Euler.Integrator-Aimbot/blob/master/wiki/thumbnail.PNG)](https://www.youtube.com/watch?v=W3NLV_rrKJU)
 
 # Conclusions
