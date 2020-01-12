@@ -168,7 +168,7 @@ This hasn't been very difficult to achieve as the position of the shooter always
 
 In order to achieve this objective we have had to implement the Monte Carlo method. To get the initial velocity we just had to generate random values to the speed and angle and check (after integrating with those values) if there was any collision. Once there was a collision, we just had to get the values and calculate the initial velocity.
 
-However, our programm just works with collisions, there is no damage mechanism to the bodies generated.  
+However, our programm just works with collisions, there is no damage mechanism to the bodies generated. Moreover, the management of the angle and speed values turned out to be a little tricky since some functions used radians and others degrees. We decided to pass to radians all values (in exception of the function declaration). 
 
 ### be game-oriented: speed first, accuracy second
 
@@ -178,6 +178,8 @@ Thanks to the FPS display in the window title, we were well aware in every momen
 
 ### Make objects move with a mouse joint.
 
+Unlike the last report that we worked with squares, now we are working with circles. The only problem that this has brought us is that we have had to recalculate the formulas in order to drag the dynamic circles correctly.
+ 
 ### Make a humanoid object that receives a variable amount of damage depending on where the bullet hits.
 Due to some complications of the main objectives and wanting to focuse on polishing the Monte Carlo algorithm, we haven't managed the time correctly to make this objective.
  
@@ -185,4 +187,18 @@ Due to some complications of the main objectives and wanting to focuse on polish
 
 We have implemented the F8 key which shows us all iterations of Monte Carlo. Although not all paths are blit at the same time, we have managed to graphically display each iteration correctly.
 
+We had a problem when drawing the resulting red trajectory because we were converting ints to floats making that some information was missed. A quick revision of the code was enough to realize this problem and solve it. 
+
 ### Optimize the Monte Carlo mehotd as far as possible, priorizing its speed rather than its accuracy.
+
+In the first iterations of the project we could see that executing Monte Carlo dropped the framerate. We could manage to solve this by modifying the function and updating the path everytime a collision was detected. This way we optimized the Monte Carlo method making it so much faster to execute.
+
+### Re-structure of Collisions
+
+We began this project carrying some problems of our last collision system. Basically some collisions between objects caused problems. In this project we have made major changes to our collision system to try to improve it. 
+
+To reduce the collisions between objects we've made that the walls are no longer square objects. We have implemented two different systems of collisions: bewteen object/object and between object/wall. Now the walls behave different from objects. 
+
+Another problem that caused us some problems was the fact that we were working with square shapes (lost info from converting floats). We have decided to now work with circle shapes as it is easier to work with. However, we have had to implement a new way to detect collision with spheres, which is way more inefficient (uses sqrt) than with squares. To prevent the code from being too slow, we have re-used the one we had (squares) to make a first check if there can be a possible collision and then proceed to use the new way to detect circles. 
+
+In the last report objects sank into each other, we have made a work-around of this problem by adjusting the position of the objects in function of a stablished delta value. 
