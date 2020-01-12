@@ -107,6 +107,13 @@ It is important to note that our function always does the maximun iterations def
 
 ![](https://github.com/AaronGCProg/Euler.Integrator-Aimbot/blob/master/wiki/trajectory.PNG)
 
+### Inputs and useful commands 
+* Left mouse button: Generates target at mouse position.
+* Space key: Shoots the bullet once a Monte Carlo path is generated.
+* 1: Creates a static particle at mouse position.
+* 2: Creates a dynamic particle at mouse position (affected by gravity).
+* F8: Debug mode where all iterations of Monte Carlo are displayed one by one. 
+
 ## Workflow (Aimbot Update UML)
 
 ![](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/AimbotUpdate.png)
@@ -120,8 +127,22 @@ On the other hand, if the space bar is pressed, the aimbot will seek for traject
 
 # Test and Validation
 
+In this section we are going to test, validate and prove how our code works. In order to do this, we have recorded a little video that shows the main features of our project.
+
 ## Video
 
 [![alt text](https://github.com/AaronGCProg/Euler.Integrator-Aimbot/blob/master/wiki/thumbnail.PNG)](https://www.youtube.com/watch?v=W3NLV_rrKJU)
+
+## Explanation
+
+At the beggining of the video we can see the origin particle where the bullets will be shot from. By clicking the left mouse button we can see how particles spawn in the cursor position. Automatically, a path is generated in color red (the Monte Carlo result trajectory). When the space key is pressed, the bullet from the origin is shot following the path until it reaches the objective. 
+
+We can see how the ball impacts optimally with the walls and the objective. By clicking "1", more particles are generated on the screen. Even generating many spheres as shown in the video and trying to resolve Monte Carlo, our programm achieves the desired path avoiding possible collisions with the spheres that aren't our target. 
+
+In the second part of the video we have pressed "F8", this is a debug mode where we can see all iterations one by one of the Monte Carlo method. 
+
+We have also implemented dynamic particles by pressing "2". As we can see in the video, we can drag these particles through our mouse joint. The bullet can also be moved with this joint. 
+
+Finally, it is worth mentioning the header of the window, where the current, the average, the target and the last FPS are displayed. This has been really helpful to be aware that our code is efficient and to make sure that calling the Monte Carlo method doesn't drop the FPS of the programm.  
 
 # Conclusions
