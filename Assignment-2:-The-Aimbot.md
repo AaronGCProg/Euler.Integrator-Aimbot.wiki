@@ -146,3 +146,31 @@ We have also implemented dynamic particles by pressing "2". As we can see in the
 Finally, it is worth mentioning the header of the window, where the current, the average, the target and the last FPS are displayed. This has been really helpful to be aware that our code is efficient and to make sure that calling the Monte Carlo method doesn't drop the FPS of the programm.  
 
 # Conclusions
+
+In order to evaluate our project, thus extracting our conclusions, we'll adress each objective individually. Our objectives were:
+
+## Main objectives
+
+### take as inputs: position of the shooter, position of the target
+
+This hasn't been very difficult to achieve as the position of the shooter always remains at the same location and the position of the target is obtained by the mouse position once the left mouse button is clicked. Furthermore, these features were already well implemented in the last report (The Euler Integrator), making it very easy to implement in here again. 
+
+### provide as output: initial velocity of the bullet that results in a hit (or damage) to the target.
+
+In order to achieve this objective we have had to implement the Monte Carlo method. To get the initial velocity we just had to generate random values to the speed and angle and check (after integrating with those values) if there was any collision. Once there was a collision, we just had to get the values and calculate the initial velocity.
+
+However, our programm just works with collisions, there is no damage mechanism to the particles generated.  
+
+### be game-oriented: speed first, accuracy second
+
+Thanks to the FPS display in the window title, we were well aware in every moment of the development if any change caused a drop or problem to the velocity of the programm. Sometime through the development, we accidentally set the number of iterations to a large number. This made the velocity go crazy and made the programm not work efficiently as well. Even so, we could manage to find the problem and solve it. 
+
+## Bonus objectives
+
+### Make objects move with a mouse joint.
+
+### Make a humanoid objects that receive a variable amount of damage depending on where the bullet hits.
+
+### Debug mode where all montecarlo paths are blit to the screen.
+
+### Optimize the Monte Carlo mehotd as far as possible, priorizing its speed rather than its accuracy.
