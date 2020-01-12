@@ -63,7 +63,7 @@ The main objective of this assignment is to develop and implement an automatic t
 
 As extra objectives and features we have set the following ones:
 * Make objects move with a mouse joint.
-* Make a humanoid objects that receive a variable amount of damage depending on where the bullet hits. 
+* Make a humanoid object that receives a variable amount of damage depending on where the bullet hits. 
 * Debug mode where all montecarlo paths are blit to the screen.
 * Optimize the Monte Carlo mehotd as far as possible, priorizing its speed rather than its accuracy. 
 
@@ -169,7 +169,7 @@ Thanks to the FPS display in the window title, we were well aware in every momen
 
 ### Make objects move with a mouse joint.
 
-### Make a humanoid objects that receive a variable amount of damage depending on where the bullet hits.
+### Make a humanoid object that receives a variable amount of damage depending on where the bullet hits.
 
 ### Debug mode where all montecarlo paths are blit to the screen.
 
