@@ -99,9 +99,9 @@ We get the input of the user right before all the logic and calculations. If we 
 ### Calculate trajectory (Monte Carlo)
 Let's have a look at this function since here it is where the basis of the Monte Carlo method resides. 
 
-Each time we want to calculate a new trajectory, we add a new particle called propagation object. We generate random numbers for the speed and angle of the trajectory. We have decided to set the angle's values between 0 and 180 degrees; and we have also set a minimun velocity due to the aimbot's efficiency (with minimum velocities, the Monte Carlo method hardly ever found a solution) and a maximum velocity (to avoid ghosting collisions). 
+Each time we want to calculate a new trajectory, we add a new body called propagation object. We generate random numbers for the speed and angle of the trajectory. We have decided to set the angle's values between 0 and 180 degrees; and we have also set a minimun velocity due to the aimbot's efficiency (with minimum velocities, the Monte Carlo method hardly ever found a solution) and a maximum velocity (to avoid ghosting collisions). 
 
-In each iteration, the propagation object will get these values and we will be checking if there is any collision with the target. In case of a collision, we will set our trajectory the angle and speed values of the propagation object that has collided. We now have the result trajectory and we are ready to shoot a particle through it. To make the particle describe the trajectory movement, we have added to our Object struct a function called AddSpeed(), which sets the speed of the result trajectory.
+In each iteration, the propagation object will get these values and we will be checking if there is any collision with the target. In case of a collision, we will set our trajectory the angle and speed values of the propagation object that has collided. We now have the result trajectory and we are ready to shoot a body through it. To make the body describe the trajectory movement, we have added to our Object struct a function called AddSpeed(), which sets the speed of the result trajectory.
 
 It is important to note that our function always does the maximun iterations defined and everytime there's a possible collision we check the number of the active iterations solved from that moment. If it's less from the previous ones, we update the "result" trajectory. This way we are optimizing the Monte Carlo method to be ready to shoot as fast as possible. 
 
@@ -110,8 +110,8 @@ It is important to note that our function always does the maximun iterations def
 ### Inputs and useful commands 
 * Left mouse button: Generates target at mouse position.
 * Space key: Shoots the bullet once a Monte Carlo path is generated.
-* 1: Creates a static particle at mouse position.
-* 2: Creates a dynamic particle at mouse position (affected by gravity).
+* 1: Creates a static body at mouse position.
+* 2: Creates a dynamic body at mouse position (affected by gravity).
 * F8: Debug mode where all iterations of Monte Carlo are displayed one by one. 
 
 ## Workflow (Aimbot Update UML)
@@ -135,13 +135,13 @@ In this section we are going to test, validate and prove how our code works. In 
 
 ## Explanation
 
-At the beggining of the video we can see the origin particle where the bullets will be shot from. By clicking the left mouse button we can see how particles spawn in the cursor position. Automatically, a path is generated in color red (the Monte Carlo result trajectory). When the space key is pressed, the bullet from the origin is shot following the path until it reaches the objective. 
+At the beggining of the video we can see the origin point, drawn as a circle, where the bullets will be shot from. By clicking the left mouse button we can see how bodies spawn at the cursor position. Automatically, a path is generated in color red (the Monte Carlo result trajectory). When the space key is pressed, the bullet from the origin is shot following the path until it reaches the objective. 
 
-We can see how the ball impacts optimally with the walls and the objective. By clicking "1", more particles are generated on the screen. Even generating many spheres as shown in the video and trying to resolve Monte Carlo, our programm achieves the desired path avoiding possible collisions with the spheres that aren't our target. 
+We can see how the ball impacts optimally with the walls and the objective. By clicking "1", more bodies are generated on the screen. Even generating many spheres as shown in the video and trying to resolve Monte Carlo, our programm achieves the desired path avoiding possible collisions with the spheres that aren't our target. 
 
 In the second part of the video we have pressed "F8", this is a debug mode where we can see all iterations one by one of the Monte Carlo method. 
 
-We have also implemented dynamic particles by pressing "2". As we can see in the video, we can drag these particles through our mouse joint. The bullet can also be moved with this joint. 
+We have also implemented dynamic bodies by pressing "2". As we can see in the video, we can drag these bodies through our mouse joint. The bullet can also be moved with this joint. 
 
 Finally, it is worth mentioning the header of the window, where the current, the average, the target and the last FPS are displayed. This has been really helpful to be aware that our code is efficient and to make sure that calling the Monte Carlo method doesn't drop the FPS of the programm.  
 
@@ -159,7 +159,7 @@ This hasn't been very difficult to achieve as the position of the shooter always
 
 In order to achieve this objective we have had to implement the Monte Carlo method. To get the initial velocity we just had to generate random values to the speed and angle and check (after integrating with those values) if there was any collision. Once there was a collision, we just had to get the values and calculate the initial velocity.
 
-However, our programm just works with collisions, there is no damage mechanism to the particles generated.  
+However, our programm just works with collisions, there is no damage mechanism to the bodies generated.  
 
 ### be game-oriented: speed first, accuracy second
 
