@@ -65,6 +65,7 @@ As extra objectives and features we have set the following ones:
 * Make objects move with a mouse joint.
 * Make a humanoid objects that receive a variable amount of damage depending on where the bullet hits. 
 * Debug mode where all montecarlo paths are blit to the screen.
+* Optimize the Monte Carlo mehotd as far as possible, priorizing its speed rather than its accuracy. 
 
 > It is important to note that before proceeding to make all these objectives we plan on cleaning and polishing the Euler Integrator project first in order to work more efficiently
 
@@ -96,7 +97,14 @@ We have created a new module Aimbot, which will be the central part of this proj
 We get the input of the user right before all the logic and calculations. If we press the left mouse button, we trigger the "Calculate MonteCarlo state" which will calculate the trajectory and will take us to the "Calculated MonteCarlo state". Once in here, the user can press SPACE and trigger the last state "shoot", that will shoot a bullet to its objective through the trajectory calculated before.
 
 ### Calculate trajectory (Monte Carlo)
-Let's have a look at this function since here it is where the basis of the Monte Carlo method resides. Each time we want to calculate a new trajectory, we add a new particle called propagation object. We generate random numbers for the speed and angle of the trajectory. In each iteration, the propagation object will get these values and we will be checking if there is any collision with the target. In case of a collision, we will set our trajectory the angle and speed values of the propagation object that has collided. We now have the result trajectory and we are ready to shoot a particle through it. To make the particle describe the trajectory movement, we have added to our Object struct a function called AddSpeed(), which sets the speed of the result trajectory.
+Let's have a look at this function since here it is where the basis of the Monte Carlo method resides. 
+
+Each time we want to calculate a new trajectory, we add a new particle called propagation object. We generate random numbers for the speed and angle of the trajectory. We have decided to set the angle's values between 0 and 180 degrees; and we have also set a minimun velocity due to the aimbot's efficiency (with minimum velocities, the Monte Carlo method hardly ever found a solution) and a maximum velocity (to avoid ghosting collisions). 
+
+In each iteration, the propagation object will get these values and we will be checking if there is any collision with the target. In case of a collision, we will set our trajectory the angle and speed values of the propagation object that has collided. We now have the result trajectory and we are ready to shoot a particle through it. To make the particle describe the trajectory movement, we have added to our Object struct a function called AddSpeed(), which sets the speed of the result trajectory.
+
+It is important to note that our function always does the maximun iterations defined and everytime there's a possible collision we check the number of the active iterations solved from that moment. If it's less from the previous ones, we update the "result" trajectory. This way we are optimizing the Monte Carlo method to be ready to shoot as fast as possible. 
+
 ![](https://github.com/AaronGCProg/Euler.Integrator/blob/master/wiki/calculatetrajectory.PNG)
 
 ## Workflow (Aimbot Update UML)
